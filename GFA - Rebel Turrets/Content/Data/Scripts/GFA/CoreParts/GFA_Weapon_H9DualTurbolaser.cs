@@ -93,6 +93,8 @@ namespace Scripts {
                     HeatSinkRate= 40, // Amount of heat lost per second.
                     ShotsInBurst = 0, // Use this if you don't want the weapon to fire an entire physical magazine in one go. Should not be more than your magazine capacity.
                     StayCharged = true, // Will start recharging whenever power cap is not full.
+                    AllowAnyAmmmo = true, // If true, enables a player to select "Any"
+                    AllowAnyAmmmoDefault = true, // If true, newly placed weapons will start with "Any" ammo selected by default
                 },
                 Audio = new HardPointAudioDef
                 {

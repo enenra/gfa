@@ -1,4 +1,4 @@
-[h1]Patch 1.3[/h1]
+[h1]Patch 1.3a[/h1]
 [list]
-[*]Colorful icons.
+[*]Add "Any" ammo selection mode, pulling in anything in the block's inventory.
 [/list]
