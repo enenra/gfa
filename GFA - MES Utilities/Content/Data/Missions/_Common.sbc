@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<Definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <EntityComponents>
+
+    <EntityComponent xsi:type="MyObjectBuilder_InventoryComponentDefinition">
+      <Id>
+        <TypeId>Inventory</TypeId>
+        <SubtypeId>GFA_Chat_MissionControl</SubtypeId>
+      </Id>
+      <Description>
+		    [RivalAI Chat]
+
+		    [UseChat:true]
+		    [StartsReady:true]
+
+		    [Chance:100]
+		    [MaxChats:-1]
+		    [BroadcastRandomly:false]
+
+		    [BroadcastChatType:Chat]
+      </Description>
+    </EntityComponent>
+
+    <EntityComponent xsi:type="MyObjectBuilder_InventoryComponentDefinition">
+      <Id>
+        <TypeId>Inventory</TypeId>
+        <SubtypeId>GFA_PlayerCondition_DummyTagCheck</SubtypeId>
+      </Id>
+      <Description>
+		    [MES Player Condition]
+
+		    [CheckPlayerTags:true]
+      </Description>
+    </EntityComponent>
+
+  </EntityComponents>
+</Definitions>

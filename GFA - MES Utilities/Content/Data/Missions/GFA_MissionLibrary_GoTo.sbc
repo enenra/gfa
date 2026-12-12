@@ -1,0 +1,367 @@
+<?xml version="1.0"?>
+<Definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <EntityComponents>
+
+    <!--
+
+      TODO
+        * Swap out audios
+
+      Keys
+        * GPSName
+        * GPSCoords
+        * GPSColor
+
+        * Author
+        * AcceptedMessage
+        * AbandonedMessage
+        * FailedMessage
+        * SuccessMessage
+
+        * ForceFailedBool
+        * ForceSuccessBool
+
+    -->
+
+    <EntityComponent xsi:type="MyObjectBuilder_InventoryComponentDefinition">
+      <Id>
+        <TypeId>Inventory</TypeId>
+        <SubtypeId>GFA_MissionLibrary_GoTo_EventTemplateGroup</SubtypeId>
+      </Id>
+      <Description>
+		    [MES Event TemplateGroup]
+
+		    [TemplateEventIds:GFA_MissionLibrary_GoTo_EventTemplate_Init]
+
+		    [TemplateEventIds:GFA_MissionLibrary_GoTo_EventTemplate_Abandoned]
+
+		    [TemplateEventIds:GFA_MissionLibrary_GoTo_EventTemplate_Failed]
+		    [TemplateEventIds:GFA_MissionLibrary_GoTo_EventTemplate_Failed_FromBool]
+
+		    [TemplateEventIds:GFA_MissionLibrary_GoTo_EventTemplate_Success]
+      </Description>
+    </EntityComponent>
+
+
+    <EntityComponent xsi:type="MyObjectBuilder_InventoryComponentDefinition">
+      <Id>
+        <TypeId>Inventory</TypeId>
+        <SubtypeId>GFA_MissionLibrary_GoTo_EventTemplate_Init</SubtypeId>
+      </Id>
+      <Description>
+		    [MES Event Template]
+
+		    [UseEvent:true]
+		    [UniqueEvent:true]
+
+		    [MinCooldownMs:2000]
+		    [MaxCooldownMs:2001]
+
+		    [ActionIds:GFA_MissionLibrary_GoTo_ActionTemplate_CreateGPS]
+      </Description>
+    </EntityComponent>
+    <EntityComponent xsi:type="MyObjectBuilder_InventoryComponentDefinition">
+      <Id>
+        <TypeId>Inventory</TypeId>
+        <SubtypeId>GFA_MissionLibrary_GoTo_ActionTemplate_CreateGPS</SubtypeId>
+      </Id>
+      <Description>
+		    [MES Event Action Template]
+
+		    [AddGPSToPlayers:true]
+		    [AddGPSPlayerConditionIds:GFA_PlayerCondition_DummyTagCheck]
+		    [UseGPSObjective:false]
+
+		    [GPSNames:{GPSName}]
+		    [GPSVector3Ds:{GPSCoords}]
+		    [GPSColorVariables:{GPSColor}]
+
+
+		    [UseChatBroadcast:true]
+		    [ChatData:GFA_Chat_MissionControl]
+
+		    [UseChatOverrideColor:true]
+		    [ChatOverrideColor:Blue]
+
+		    [UseChatOverrideAuthor:true]
+		    [ChatOverrideAuthor:{Author}]
+
+		    [UseChatOverrideMessage:true]
+		    [ChatOverrideMessage:{AcceptedMessage}]
+
+		    [UseChatOverrideAudio:true]
+		    [ChatOverrideAudio:MES-ShipyardSell]
+
+		    [ChatBroadcastToSpecificPlayers:true]
+		    [ChatBroadcastPlayerConditionIds:GFA_PlayerCondition_DummyTagCheck]
+
+
+		    [AddPlayerConditionPlayerTags:true]
+		    [AddIncludedPlayerTags:@{InstanceId}]
+
+        [AddTagstoPlayers:true]
+        [AddTagsPlayerConditionIds:{InactiveCondition}]
+        [AddTags:{ActiveTag}]
+
+        [//DebugChatMessage:Create GPS]
+      </Description>
+    </EntityComponent>
+
+
+    <EntityComponent xsi:type="MyObjectBuilder_InventoryComponentDefinition">
+      <Id>
+        <TypeId>Inventory</TypeId>
+        <SubtypeId>GFA_MissionLibrary_GoTo_EventTemplate_Abandoned</SubtypeId>
+      </Id>
+      <Description>
+		    [MES Event Template]
+
+		    [Tags:Abandoned@{InstanceId}]
+
+		    [UseEvent:false]
+		    [UniqueEvent:true]
+
+		    [ActionIds:GFA_MissionLibrary_GoTo_ActionTemplate_Abandoned]
+      </Description>
+    </EntityComponent>
+    <EntityComponent xsi:type="MyObjectBuilder_InventoryComponentDefinition">
+      <Id>
+        <TypeId>Inventory</TypeId>
+        <SubtypeId>GFA_MissionLibrary_GoTo_ActionTemplate_Abandoned</SubtypeId>
+      </Id>
+      <Description>
+		    [MES Event Action Template]
+
+		    [RemoveThisInstanceGroup:true]
+
+		    [RemoveGPSFromPlayers:true]
+		    [RemoveGPSNames:{GPSName}]
+		    [RemoveGPSPlayerConditionIds:GFA_PlayerCondition_DummyTagCheck]
+
+
+		    [UseChatBroadcast:true]
+		    [ChatData:GFA_Chat_MissionControl]
+
+		    [UseChatOverrideColor:true]
+		    [ChatOverrideColor:Red]
+
+		    [UseChatOverrideAuthor:true]
+		    [ChatOverrideAuthor:{Author}]
+
+		    [UseChatOverrideMessage:true]
+		    [ChatOverrideMessage:{AbandonedMessage}]
+
+		    [UseChatOverrideAudio:true]
+		    [ChatOverrideAudio:MES-ShipyardSell]
+
+		    [ChatBroadcastToSpecificPlayers:true]
+		    [ChatBroadcastPlayerConditionIds:GFA_PlayerCondition_DummyTagCheck]
+
+
+		    [AddPlayerConditionPlayerTags:true]
+		    [AddIncludedPlayerTags:@{InstanceId}]
+
+        [RemoveTagsFromPlayers:true]
+        [RemoveTagsPlayerConditionIds:{ActiveCondition}]
+        [RemoveTags:{ActiveTag}]
+
+        [//DebugChatMessage:Abandoned]
+      </Description>
+    </EntityComponent>
+
+
+    <EntityComponent xsi:type="MyObjectBuilder_InventoryComponentDefinition">
+      <Id>
+        <TypeId>Inventory</TypeId>
+        <SubtypeId>GFA_MissionLibrary_GoTo_EventTemplate_Failed</SubtypeId>
+      </Id>
+      <Description>
+		    [MES Event Template]
+
+		    [Tags:Failed@{InstanceId}]
+
+		    [UseEvent:false]
+		    [UniqueEvent:true]
+
+		    [ActionIds:GFA_MissionLibrary_GoTo_ActionTemplate_Failed]
+      </Description>
+    </EntityComponent>
+    <EntityComponent xsi:type="MyObjectBuilder_InventoryComponentDefinition">
+      <Id>
+        <TypeId>Inventory</TypeId>
+        <SubtypeId>GFA_MissionLibrary_GoTo_ActionTemplate_Failed</SubtypeId>
+      </Id>
+      <Description>
+		    [MES Event Action Template]
+
+		    [TryContractFail:true]
+
+		    [RemoveGPSFromPlayers:true]
+		    [RemoveGPSNames:{GPSName}]
+		    [RemoveGPSPlayerConditionIds:GFA_PlayerCondition_DummyTagCheck]
+
+
+		    [UseChatBroadcast:true]
+		    [ChatData:GFA_Chat_MissionControl]
+
+		    [UseChatOverrideColor:true]
+		    [ChatOverrideColor:Red]
+
+		    [UseChatOverrideAuthor:true]
+		    [ChatOverrideAuthor:{Author}]
+
+		    [UseChatOverrideMessage:true]
+		    [ChatOverrideMessage:{FailedMessage}]
+
+		    [UseChatOverrideAudio:true]
+		    [ChatOverrideAudio:MES-ShipyardSell]
+
+		    [ChatBroadcastToSpecificPlayers:true]
+		    [ChatBroadcastPlayerConditionIds:GFA_PlayerCondition_DummyTagCheck]
+
+
+		    [AddPlayerConditionPlayerTags:true]
+		    [AddIncludedPlayerTags:@{InstanceId}]
+
+        [RemoveTagsFromPlayers:true]
+        [RemoveTagsPlayerConditionIds:{ActiveCondition}]
+        [RemoveTags:{ActiveTag}]
+
+        [//DebugChatMessage:Failed]
+      </Description>
+    </EntityComponent>
+
+    <EntityComponent xsi:type="MyObjectBuilder_InventoryComponentDefinition">
+      <Id>
+        <TypeId>Inventory</TypeId>
+        <SubtypeId>GFA_MissionLibrary_GoTo_EventTemplate_Failed_FromBool</SubtypeId>
+      </Id>
+      <Description>
+		    [MES Event Template]
+
+		    [UseEvent:true]
+		    [UniqueEvent:true]
+
+		    [MinCooldownMs:5000]
+		    [MaxCooldownMs:15001]
+
+		    [ConditionIds:GFA_MissionLibrary_GoTo_ConditionTemplate_Failed_FromBool]
+
+		    [ActionIds:GFA_MissionLibrary_GoTo_ActionTemplate_Failed]
+      </Description>
+    </EntityComponent>
+    <EntityComponent xsi:type="MyObjectBuilder_InventoryComponentDefinition">
+      <Id>
+        <TypeId>Inventory</TypeId>
+        <SubtypeId>GFA_MissionLibrary_GoTo_ConditionTemplate_Failed_FromBool</SubtypeId>
+      </Id>
+      <Description>
+		    [MES Event Condition Template]
+
+		    [CheckTrueBooleans:true]
+		    [TrueBooleans:{ForceFailBool}]
+      </Description>
+    </EntityComponent>
+
+
+    <EntityComponent xsi:type="MyObjectBuilder_InventoryComponentDefinition">
+      <Id>
+        <TypeId>Inventory</TypeId>
+        <SubtypeId>GFA_MissionLibrary_GoTo_EventTemplate_Success</SubtypeId>
+      </Id>
+      <Description>
+		    [MES Event Template]
+
+		    [UseEvent:true]
+		    [UniqueEvent:true]
+
+		    [MinCooldownMs:5000]
+		    [MaxCooldownMs:5001]
+
+		    [ConditionIds:GFA_MissionLibrary_GoTo_ConditionTemplate_Success]
+
+		    [ActionIds:GFA_MissionLibrary_GoTo_ActionTemplate_Success_Delay]
+      </Description>
+    </EntityComponent>
+    <EntityComponent xsi:type="MyObjectBuilder_InventoryComponentDefinition">
+      <Id>
+        <TypeId>Inventory</TypeId>
+        <SubtypeId>GFA_MissionLibrary_GoTo_ConditionTemplate_Success</SubtypeId>
+      </Id>
+      <Description>
+		    [MES Event Condition Template]
+
+        [UseAnyPassingCondition:true]
+
+		    [CheckPlayerNear:true]
+		    [PlayerNearCoords:{GPSCoords}]
+		    [PlayerNearDistanceFromCoordsCounter:{GPSDistance}]
+
+		    [CheckTrueBooleans:true]
+		    [TrueBooleans:{ForceSuccessBool}]
+      </Description>
+    </EntityComponent>
+    <EntityComponent xsi:type="MyObjectBuilder_InventoryComponentDefinition">
+      <Id>
+        <TypeId>Inventory</TypeId>
+        <SubtypeId>GFA_MissionLibrary_GoTo_ActionTemplate_Success_Delay</SubtypeId>
+      </Id>
+      <Description>
+		    [MES Event Action Template]
+
+		    [TryContractSuccess:true]
+
+		    [RemoveGPSFromPlayers:true]
+		    [RemoveGPSNames:{GPSName}]
+		    [RemoveGPSPlayerConditionIds:GFA_PlayerCondition_DummyTagCheck]
+
+
+		    [UseChatBroadcast:true]
+		    [ChatData:GFA_Chat_MissionControl]
+
+		    [UseChatOverrideColor:true]
+		    [ChatOverrideColor:Green]
+
+		    [UseChatOverrideAuthor:true]
+		    [ChatOverrideAuthor:{Author}]
+
+		    [UseChatOverrideMessage:true]
+		    [ChatOverrideMessage:{SuccessMessage}]
+
+		    [UseChatOverrideAudio:true]
+		    [ChatOverrideAudio:MES-ShipyardSell]
+
+		    [ChatBroadcastToSpecificPlayers:true]
+		    [ChatBroadcastPlayerConditionIds:GFA_PlayerCondition_DummyTagCheck]
+
+
+		    [AddPlayerConditionPlayerTags:true]
+		    [AddIncludedPlayerTags:@{InstanceId}]
+
+        [RemoveTagsFromPlayers:true]
+        [RemoveTagsPlayerConditionIds:{ActiveCondition}]
+        [RemoveTags:{ActiveTag}]
+
+        [ChangeBooleans:true]
+        [SetBooleansTrue:{SuccessBool}]
+
+        [//DebugChatMessage:Success]
+      </Description>
+    </EntityComponent>
+    <EntityComponent xsi:type="MyObjectBuilder_InventoryComponentDefinition">
+      <Id>
+        <TypeId>Inventory</TypeId>
+        <SubtypeId>GFA_MissionLibrary_GoTo_EventTemplate_Success_Delay</SubtypeId>
+      </Id>
+      <Description>
+		    [MES Event Template]
+
+		    [UseEvent:true]
+		    [UniqueEvent:true]
+
+		    [ActionIds:GFA_MissionLibrary_GoTo_ActionTemplate_Success]
+      </Description>
+    </EntityComponent>
+
+  </EntityComponents>
+</Definitions>
