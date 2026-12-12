@@ -1,0 +1,168 @@
+<?xml version="1.0"?>
+<Definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ContractTypes>
+
+    <ContractType xsi:type="MyObjectBuilder_ContractTypeDeliverDefinition">
+      <Id>
+        <TypeId>ContractTypeDefinition</TypeId>
+        <SubtypeId>GFA_ANS_MainPlot_1_Contract</SubtypeId>
+      </Id>
+      <Icon>Textures\GUI\Icons\Contracts\BountyContract_PvE.dds</Icon>
+      <Icon>Textures\GUI\Icons\Contracts\HaulingContract_Header.dds</Icon>
+    </ContractType>
+
+  </ContractTypes>
+  <EntityComponents>
+
+    <EntityComponent xsi:type="MyObjectBuilder_InventoryComponentDefinition">
+      <Id>
+        <TypeId>Inventory</TypeId>
+        <SubtypeId>GFA_ANS_MainPlot_1_Event</SubtypeId>
+      </Id>
+      <Description>
+        [MES Event]
+
+        [UseEvent:true]
+        [UniqueEvent:false]
+
+        [MinCooldownMs:5000]
+        [MaxCooldownMs:5001]
+
+        [ConditionIds:GFA_ANS_MainPlot_1_EventCondition]
+
+        [ActionIds:GFA_ANS_MainPlot_1_EventAction_IssueMission]
+      </Description>
+    </EntityComponent>
+    <EntityComponent xsi:type="MyObjectBuilder_InventoryComponentDefinition">
+      <Id>
+        <TypeId>Inventory</TypeId>
+        <SubtypeId>GFA_ANS_MainPlot_1_EventCondition</SubtypeId>
+      </Id>
+      <Description>
+        [MES Event Condition]
+
+        [CheckTrueBooleans:true]
+        [TrueBooleans:GFA_ANS_MainPlot_Active]
+
+        [CheckFalseBooleans:true]
+        [FalseBooleans:GFA_ANS_MainPlot_1_Completed]
+
+        [CheckNpcGridInWorld:true]
+        [CheckNpcGridInWorldByName:(NPC-GFA-DoNotDelete)Jundar Farmstead]
+
+		    [CheckPlayerNear:true]
+		    [PlayerNearCoordsVariable:{GFA_ANS_Location_Jundar}]
+		    [PlayerNearDistanceFromCoordsCounter:1500]
+
+        [CheckPlayerCondition:true]
+        [PlayerConditionIds:GFA_ANS_MainPlot_1_PlayerCondition_Eligible]
+      </Description>
+    </EntityComponent>
+    <EntityComponent xsi:type="MyObjectBuilder_InventoryComponentDefinition">
+      <Id>
+        <TypeId>Inventory</TypeId>
+        <SubtypeId>GFA_ANS_MainPlot_1_PlayerCondition_Eligible</SubtypeId>
+      </Id>
+      <Description>
+		    [MES Player Condition]
+
+		    [CheckPlayerTags:true]
+        [ExcludedPlayerTags:GFA_ANS_MainPlot_1_Active]
+      </Description>
+    </EntityComponent>
+    <EntityComponent xsi:type="MyObjectBuilder_InventoryComponentDefinition">
+      <Id>
+        <TypeId>Inventory</TypeId>
+        <SubtypeId>GFA_ANS_MainPlot_1_PlayerCondition_Ineligible</SubtypeId>
+      </Id>
+      <Description>
+		    [MES Player Condition]
+
+		    [CheckPlayerTags:true]
+        [IncludedPlayerTags:GFA_ANS_MainPlot_1_Active]
+      </Description>
+    </EntityComponent>
+    <EntityComponent xsi:type="MyObjectBuilder_InventoryComponentDefinition">
+      <Id>
+        <TypeId>Inventory</TypeId>
+        <SubtypeId>GFA_ANS_MainPlot_1_EventAction_IssueMission</SubtypeId>
+      </Id>
+      <Description>
+        [MES Event Action]
+
+        [IssueMissions:true]
+        [IssueMissionIds:GFA_ANS_MainPlot_1_Mission]
+        [IssueMissionPlayerConditionIds:GFA_ANS_MainPlot_1_PlayerCondition_Eligible]
+        [IssueMissionFactionTags:CIV]
+
+        [IssueMissionHostNpcGridNames:(NPC-GFA-DoNotDelete)Jundar Farmstead]
+        [IssueMissionHostContractBlocks:Contracts]
+
+        [//IssueMissionLocations:{X:2981189.52648293 Y:-995850.23332309 Z:-3819015.89319587}]
+        [//IssueMissionOverridePositioninPlayerCondition:true]
+
+        [//DebugChatMessage:Issuing Mission through event.]
+      </Description>
+    </EntityComponent>
+
+    <EntityComponent xsi:type="MyObjectBuilder_InventoryComponentDefinition">
+      <Id>
+        <TypeId>Inventory</TypeId>
+        <SubtypeId>GFA_ANS_MainPlot_1_Mission</SubtypeId>
+      </Id>
+      <Description>
+        [MES Mission]
+
+        [Title:Survey Surroundings]
+        [Description:Please do this, thanks.]
+
+        [ContractSubtypeId:GFA_ANS_MainPlot_1_Contract]
+
+        [OverrideFaction:CIV]
+        [Exclusive:true]
+        [PreventAbandon:true]
+        [SharedMissionPlayerRange:-1]
+
+        [Reward:100000]
+
+        [PersistentEventConditionIds:GFA_ANS_MainPlot_1_EventCondition_StartRequirements]
+
+        [InstanceEventGroupId:GFA_MissionLibrary_GoTo_EventTemplateGroup]
+
+        [ReplacePairs:{GPSName},Reach Viewpoint]
+        [ReplacePairs:{GPSCoords},{X:2981193.04403033 Y:-995851.040699687 Z:-3819025.03470023}]
+        [ReplacePairs:{GPSColor},{X:255 Y:135 Z:0}]
+        [ReplacePairs:{GPSDistance},2]
+
+        [ReplacePairs:{Author},Mission Control]
+        [ReplacePairs:{AcceptedMessage},Thanks for accepting this mission!]
+        [ReplacePairs:{AbandonedMessage},Why would you abandon this mission?]
+        [ReplacePairs:{SuccessMessage},You succeeded at this mission!]
+
+        [ReplacePairs:{InactiveCondition},GFA_ANS_MainPlot_1_PlayerCondition_Eligible]
+        [ReplacePairs:{ActiveCondition},GFA_ANS_MainPlot_1_PlayerCondition_Ineligible]
+        [ReplacePairs:{ActiveTag},GFA_ANS_MainPlot_1_Active]
+
+        [ReplacePairs:{SuccessBool},GFA_ANS_MainPlot_1_Completed]
+
+        [ActivateBooleanNameOnSucces:GFA_ANS_MainPlot_1_Completed]
+      </Description>
+    </EntityComponent>
+    <EntityComponent xsi:type="MyObjectBuilder_InventoryComponentDefinition">
+      <Id>
+        <TypeId>Inventory</TypeId>
+        <SubtypeId>GFA_ANS_MainPlot_1_EventCondition_StartRequirements</SubtypeId>
+      </Id>
+      <Description>
+        [MES Event Condition]
+
+        [CheckTrueBooleans:true]
+        [TrueBooleans:GFA_ANS_MainPlot_Active]
+
+        [CheckFalseBooleans:true]
+        [FalseBooleans:GFA_ANS_MainPlot_1_Completed]
+      </Description>
+    </EntityComponent>
+
+  </EntityComponents>
+</Definitions>

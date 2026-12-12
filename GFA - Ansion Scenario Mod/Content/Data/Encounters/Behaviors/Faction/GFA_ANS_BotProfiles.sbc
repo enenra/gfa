@@ -1,0 +1,66 @@
+<?xml version="1.0"?>
+<Definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <EntityComponents>
+
+    <EntityComponent xsi:type="MyObjectBuilder_InventoryComponentDefinition">
+      <Id>
+        <TypeId>Inventory</TypeId>
+        <SubtypeId>GFA_ANS_BotProfile_Crew</SubtypeId>
+      </Id>
+      <Description>
+        [MES Bot Spawn]
+
+        [BotType:MyObjectBuilder_HumanoidBot/CombatAstronaut]
+
+        [BotDisplayName:Bandit]
+        [BotFactionTag:CIV]
+
+        [Tags:TestProfile1]
+        [Tags:TestProfile2]
+
+        [WeaponsContainerId:NpcCombatWeaponsLight]
+        [LootContainerId:NpcBodyLoot]
+        [ChatMessageSetId:Builder]
+
+        [//SpawnSeated:true]
+        [//SpawnBlocks:MyObjectBuilder_Cockpit/LargeBlockCockpitSeat]
+        [//SpawnBlocks:MyObjectBuilder_Cockpit/PassengerSeatLarge]
+        [SpawnBlocks:MyObjectBuilder_CubeBlock/Passage2Wall]
+
+        [Color:{X:234 Y:214 Z:63}]
+        [AssetOverrideSets:Veteran]
+      </Description>
+    </EntityComponent>
+
+    <EntityComponent xsi:type="MyObjectBuilder_InventoryComponentDefinition">
+      <Id>
+        <TypeId>Inventory</TypeId>
+        <SubtypeId>GFA_ANS_BotProfile_Contract</SubtypeId>
+      </Id>
+      <Description>
+        [MES Bot Spawn]
+
+        [BotType:MyObjectBuilder_HumanoidBot/Astronaut]
+
+        [BotDisplayName:Contract Guy]
+        [BotFactionTag:CIV]
+
+        [Tags:contract]
+
+        [BlockInteractionType:Contract]
+        [InteractionBlockId:MyObjectBuilder_ContractBlock/ContractBlock]
+        [InteractionBlockName:Contracts]
+
+        [//WeaponsContainerId:NpcCombatWeaponsLight]
+        [LootContainerId:NpcBodyLoot]
+        [ChatMessageSetId:Builder]
+
+        [SpawnBlocks:MyObjectBuilder_CubeBlock/Passage2Wall]
+
+        [Color:{X:255 Y:255 Z:255}]
+        [AssetOverrideSets:Veteran]
+      </Description>
+    </EntityComponent>
+
+  </EntityComponents>
+</Definitions>

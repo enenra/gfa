@@ -1,0 +1,64 @@
+<?xml version="1.0"?>
+<Definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ContractTypes>
+
+    <ContractType xsi:type="MyObjectBuilder_ContractTypeDeliverDefinition">
+      <Id>
+        <TypeId>ContractTypeDefinition</TypeId>
+        <SubtypeId>GFA_ANS_MainPlot_1_Contract1</SubtypeId>
+      </Id>
+      <Icon>Textures\GUI\Icons\Contracts\BountyContract_PvE.dds</Icon>
+      <Icon>Textures\GUI\Icons\Contracts\HaulingContract_Header.dds</Icon>
+    </ContractType>
+
+  </ContractTypes>
+  <EntityComponents>
+
+    <EntityComponent xsi:type="MyObjectBuilder_InventoryComponentDefinition">
+      <Id>
+        <TypeId>Inventory</TypeId>
+        <SubtypeId>GFA_ANS_MainPlot_1_Mission1</SubtypeId>
+      </Id>
+      <Description>
+        [MES Mission]
+
+        [Tags:ITC]
+
+        [ContractSubtypeId:GFA_ANS_MainPlot_1_Contract]
+
+        [Title:{EventName}]
+        [Description:{Description}]
+
+        [PersistantEventConditionIds:GFA_ANS_MainPlot_1_EventCondition]
+
+        [InstanceEventGroupId:{InstanceEventGroupId}]
+
+        [Reward:{Reward}]
+        [Collateral:{Collateral}]
+        [ReputationReward:{ReputationReward}]
+        [FailReputationPrice:{FailReputationPrice}]
+        [Duration:{Duration}]
+
+        [CustomApiMapping:AaW-MissionMapping]
+      </Description>
+    </EntityComponent>
+
+    <EntityComponent xsi:type="MyObjectBuilder_InventoryComponentDefinition">
+      <Id>
+        <TypeId>Inventory</TypeId>
+        <SubtypeId>GFA_ANS_MainPlot_1_EventCondition1</SubtypeId>
+      </Id>
+      <Description>
+        [MES Event Condition]
+
+        [UseAnyPassingCondition:false]
+
+        [CheckFalseBooleans:true]
+        [AllowAnyFalseBoolean:false]
+        [FalseBooleans:MarleenDownloaded]
+        [FalseBooleans:MarleenDestroyed]
+      </Description>
+    </EntityComponent>
+
+  </EntityComponents>
+</Definitions>
