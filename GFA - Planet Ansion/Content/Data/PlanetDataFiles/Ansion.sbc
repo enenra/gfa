@@ -1842,7 +1842,7 @@
 				<MaterialGroup Name="Settlements and Roads" Value="200">
 					<Rule>
 						<Layers>
-							<Layer Material="Soil" Depth="5.0"/>
+							<Layer Material="Road" Depth="5.0"/>
 							<Layer Material="DesertRocks" Depth="50.0"/>
 						</Layers>
 						<Height Min="0.0" Max="1.0"/>
@@ -1898,12 +1898,12 @@
 				<MaterialGroup Name="Wheatfields - Roads" Value="206">
 					<Rule>
 						<Layers>
-							<Layer Material="Soil" Depth="5.0"/>
+							<Layer Material="Road" Depth="5.0"/>
 							<Layer Material="DesertRocks" Depth="50.0"/>
 						</Layers>
 						<Height Min="0.0" Max="1.0"/>
 						<Latitude Min="0.0" Max="90.0"/>
-						<Slope Min="0.0" Max="30.0"/>
+						<Slope Min="0.0" Max="35.0"/>
 					</Rule>
 					<Rule>
 						<Layers>
@@ -1913,7 +1913,7 @@
 						</Layers>
 						<Height Min="0.0" Max="1.0"/>
 						<Latitude Min="0.0" Max="90.0"/>
-						<Slope Min="30.0" Max="60.0"/>
+						<Slope Min="35.0" Max="60.0"/>
 					</Rule>
 					<Rule>
 						<Layers>
