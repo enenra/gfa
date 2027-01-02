@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<Definitions xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Sounds>
+
+    <Sound>
+      <Id>
+        <TypeId>MyObjectBuilder_AudioDefinition</TypeId>
+        <SubtypeId>Arc_GFA_UI_ZoneEnter</SubtypeId>
+      </Id>
+      <Category>HUD</Category>
+      <PitchVariation>0</PitchVariation>
+      <PreventSynchronization>1</PreventSynchronization>
+      <Volume>0.25</Volume>
+      <Waves>
+        <Wave Type="D2">
+          <Start>Audio\Arc_GFA_UI_ZoneEnter.wav</Start>
+        </Wave>
+      </Waves>
+    </Sound>
+    <Sound>
+      <Id>
+        <TypeId>MyObjectBuilder_AudioDefinition</TypeId>
+        <SubtypeId>Real_GFA_UI_ZoneEnter</SubtypeId>
+      </Id>
+      <Category>HUD</Category>
+      <PitchVariation>0</PitchVariation>
+      <PreventSynchronization>1</PreventSynchronization>
+      <RealisticFilter>realShipFilter</RealisticFilter>
+      <Volume>0.5</Volume>
+      <Waves>
+        <Wave Type="D2">
+          <Start>Audio\Arc_GFA_UI_ZoneEnter.wav</Start>
+        </Wave>
+      </Waves>
+    </Sound>
+
+  </Sounds>
+</Definitions>

@@ -7,12 +7,13 @@
       <CubeGrids>
         <CubeGrid>
           <SubtypeName />
-          <EntityId>96050988261117732</EntityId>
+          <EntityId>83645588777306822</EntityId>
           <PersistentFlags>CastShadows InScene</PersistentFlags>
+          <Name>83645588777306822</Name>
           <PositionAndOrientation>
-            <Position x="2982060.0152583858" y="-994672.910579027" z="-3819388.9501865078" />
+            <Position x="0" y="0" z="0" />
             <Forward x="-0.724720061" y="-0.589390934" z="0.3569302" />
-            <Up x="-0.4612407" y="0.03012904" z="-0.886763334" />
+            <Up x="-0.4612407" y="0.0301290415" z="-0.886763334" />
             <Orientation>
               <X>-0.6779929</X>
               <Y>0.4677507</Y>
@@ -25,10 +26,9 @@
           <CubeBlocks>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_RemoteControl">
               <SubtypeName>LargeBlockRemoteControl</SubtypeName>
-              <EntityId>83001328319801742</EntityId>
+              <EntityId>108238280972526006</EntityId>
               <ColorMaskHSV x="0" y="-0.8" z="0" />
               <Owner>144115188075855895</Owner>
-              <BuiltBy>144115188075855895</BuiltBy>
               <ComponentContainer>
                 <Components>
                   <ComponentData>
@@ -69,20 +69,20 @@
               <NumberInGrid>1</NumberInGrid>
               <UseSingleWeaponMode>false</UseSingleWeaponMode>
               <Toolbar>
-                <ToolbarType>Character</ToolbarType>
+                <ToolbarType>Ship</ToolbarType>
                 <SelectedSlot xsi:nil="true" />
                 <Slots />
                 <SlotsGamepad />
               </Toolbar>
               <SelectedGunId xsi:nil="true" />
               <BuildToolbar>
-                <ToolbarType>Character</ToolbarType>
+                <ToolbarType>BuildCockpit</ToolbarType>
                 <SelectedSlot xsi:nil="true" />
                 <Slots />
                 <SlotsGamepad />
               </BuildToolbar>
               <OnLockedToolbar>
-                <ToolbarType>Character</ToolbarType>
+                <ToolbarType>ButtonPanel</ToolbarType>
                 <SelectedSlot xsi:nil="true" />
                 <Slots />
                 <SlotsGamepad />
@@ -108,136 +108,114 @@
               <SubtypeName>AQD_LG_Conc_Block</SubtypeName>
               <Min x="0" y="1" z="0" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_Block</SubtypeName>
               <Min x="0" y="2" z="0" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_Block</SubtypeName>
               <Min x="-9" y="3" z="0" />
               <ColorMaskHSV x="0" y="-0.8" z="0.2" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_Block</SubtypeName>
               <Min x="-1" y="2" z="0" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_Block</SubtypeName>
               <Min x="-2" y="2" z="0" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_Block</SubtypeName>
               <Min x="-3" y="2" z="0" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_Block</SubtypeName>
               <Min x="-4" y="2" z="0" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_Block</SubtypeName>
               <Min x="-5" y="2" z="0" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_Block</SubtypeName>
               <Min x="-6" y="2" z="0" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_Block</SubtypeName>
               <Min x="-7" y="2" z="0" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_Block</SubtypeName>
               <Min x="-8" y="2" z="0" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_Block</SubtypeName>
               <Min x="-9" y="2" z="0" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_Block</SubtypeName>
               <Min x="1" y="2" z="0" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_Block</SubtypeName>
               <Min x="2" y="2" z="0" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_Block</SubtypeName>
               <Min x="3" y="2" z="0" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_Block</SubtypeName>
               <Min x="4" y="2" z="0" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_Block</SubtypeName>
               <Min x="5" y="2" z="0" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_Block</SubtypeName>
               <Min x="6" y="2" z="0" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_Block</SubtypeName>
               <Min x="7" y="2" z="0" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_Block</SubtypeName>
               <Min x="8" y="2" z="0" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_Block</SubtypeName>
               <Min x="9" y="2" z="0" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_BatteryBlock">
               <SubtypeName>LargeBlockBatteryBlock</SubtypeName>
-              <EntityId>138072088751181429</EntityId>
+              <EntityId>119491528098386562</EntityId>
               <Min x="0" y="-1" z="0" />
               <BlockOrientation Forward="Left" Up="Up" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
               <Owner>144115188075855895</Owner>
-              <BuiltBy>144115188075855895</BuiltBy>
               <ShareMode>Faction</ShareMode>
               <ShowOnHUD>false</ShowOnHUD>
               <ShowInTerminal>false</ShowInTerminal>
@@ -256,534 +234,463 @@
               <SubtypeName>AQD_LG_Conc_Block</SubtypeName>
               <Min x="9" y="3" z="0" />
               <ColorMaskHSV x="0" y="-0.8" z="0.2" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_HalfArmorBlock</SubtypeName>
               <Min x="1" y="0" z="0" />
               <BlockOrientation Forward="Left" Up="Up" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_HalfArmorBlock</SubtypeName>
               <Min x="0" y="0" z="-1" />
               <BlockOrientation Forward="Backward" Up="Down" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_HalfArmorBlock</SubtypeName>
               <Min x="0" y="-1" z="-1" />
               <BlockOrientation Forward="Backward" Up="Down" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_HalfArmorBlock</SubtypeName>
               <Min x="1" y="-1" z="0" />
               <BlockOrientation Forward="Left" Up="Up" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_HalfArmorBlock</SubtypeName>
               <Min x="-1" y="0" z="0" />
               <BlockOrientation Forward="Right" Up="Down" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_HalfArmorBlock</SubtypeName>
               <Min x="-1" y="-1" z="0" />
               <BlockOrientation Forward="Right" Up="Down" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_HalfArmorBlock</SubtypeName>
               <Min x="0" y="0" z="1" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_HalfArmorBlock</SubtypeName>
               <Min x="0" y="-1" z="1" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_HalfSlopeArmorBlock</SubtypeName>
               <Min x="-1" y="-1" z="1" />
               <BlockOrientation Forward="Right" Up="Backward" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_HalfSlopeArmorBlock</SubtypeName>
               <Min x="-1" y="0" z="1" />
               <BlockOrientation Forward="Right" Up="Backward" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_HalfSlopeArmorBlock</SubtypeName>
               <Min x="1" y="0" z="1" />
               <BlockOrientation Forward="Forward" Up="Right" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_HalfSlopeArmorBlock</SubtypeName>
               <Min x="1" y="0" z="-1" />
               <BlockOrientation Forward="Left" Up="Forward" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_HalfSlopeArmorBlock</SubtypeName>
               <Min x="1" y="-1" z="-1" />
               <BlockOrientation Forward="Backward" Up="Right" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_HalfSlopeArmorBlock</SubtypeName>
               <Min x="1" y="-1" z="1" />
               <BlockOrientation Forward="Left" Up="Backward" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_HalfSlopeArmorBlock</SubtypeName>
               <Min x="-1" y="-1" z="-1" />
               <BlockOrientation Forward="Right" Up="Forward" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_HalfSlopeArmorBlock</SubtypeName>
               <Min x="-1" y="0" z="-1" />
               <BlockOrientation Forward="Right" Up="Forward" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_HalfSlopeArmorBlock</SubtypeName>
               <Min x="-1" y="-2" z="0" />
               <BlockOrientation Forward="Right" Up="Down" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_HalfSlopeArmorBlock</SubtypeName>
               <Min x="0" y="-2" z="1" />
               <BlockOrientation Forward="Up" Up="Backward" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_HalfSlopeArmorBlock</SubtypeName>
               <Min x="1" y="-2" z="0" />
               <BlockOrientation Forward="Left" Up="Down" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_HalfSlopeArmorBlock</SubtypeName>
               <Min x="0" y="-2" z="-1" />
               <BlockOrientation Forward="Backward" Up="Down" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_HalfSlopeCorner</SubtypeName>
               <Min x="-1" y="-2" z="-1" />
               <BlockOrientation Forward="Forward" Up="Left" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_HalfSlopeCorner</SubtypeName>
               <Min x="-1" y="-2" z="1" />
               <BlockOrientation Forward="Left" Up="Backward" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_HalfSlopeCorner</SubtypeName>
               <Min x="1" y="-2" z="1" />
               <BlockOrientation Forward="Right" Up="Down" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_HalfSlopeCorner</SubtypeName>
               <Min x="1" y="-2" z="-1" />
               <BlockOrientation Forward="Forward" Up="Down" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_HalfArmorBlock</SubtypeName>
               <Min x="0" y="-2" z="0" />
               <BlockOrientation Forward="Up" Up="Backward" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_HalfArmorBlock</SubtypeName>
               <Min x="0" y="1" z="-1" />
               <BlockOrientation Forward="Backward" Up="Down" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_HalfArmorBlock</SubtypeName>
               <Min x="-1" y="1" z="0" />
               <BlockOrientation Forward="Right" Up="Down" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_HalfArmorBlock</SubtypeName>
               <Min x="1" y="1" z="0" />
               <BlockOrientation Forward="Left" Up="Up" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_HalfArmorBlock</SubtypeName>
               <Min x="0" y="1" z="1" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_HalfSlopeArmorBlock</SubtypeName>
               <Min x="-1" y="1" z="1" />
               <BlockOrientation Forward="Right" Up="Backward" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_HalfSlopeArmorBlock</SubtypeName>
               <Min x="1" y="1" z="1" />
               <BlockOrientation Forward="Forward" Up="Right" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_HalfSlopeArmorBlock</SubtypeName>
               <Min x="1" y="1" z="-1" />
               <BlockOrientation Forward="Left" Up="Forward" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_HalfSlopeArmorBlock</SubtypeName>
               <Min x="-1" y="1" z="-1" />
               <BlockOrientation Forward="Backward" Up="Left" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_Slope2Base</SubtypeName>
               <Min x="8" y="3" z="0" />
               <BlockOrientation Forward="Down" Up="Left" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_Slope2Base</SubtypeName>
               <Min x="-8" y="3" z="0" />
               <BlockOrientation Forward="Down" Up="Right" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_Slope2Base</SubtypeName>
               <Min x="-10" y="3" z="0" />
               <BlockOrientation Forward="Down" Up="Left" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_Slope2Base</SubtypeName>
               <Min x="-9" y="3" z="-1" />
               <BlockOrientation Forward="Down" Up="Forward" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_Slope2Base</SubtypeName>
               <Min x="9" y="3" z="-1" />
               <BlockOrientation Forward="Down" Up="Forward" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_Slope2Base</SubtypeName>
               <Min x="10" y="3" z="0" />
               <BlockOrientation Forward="Down" Up="Right" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_Slope2Base</SubtypeName>
               <Min x="-9" y="3" z="1" />
               <BlockOrientation Forward="Down" Up="Backward" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_Slope2Base</SubtypeName>
               <Min x="9" y="3" z="1" />
               <BlockOrientation Forward="Down" Up="Backward" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_Corner2Base</SubtypeName>
               <Min x="-10" y="3" z="1" />
               <BlockOrientation Forward="Forward" Up="Left" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_Corner2Base</SubtypeName>
               <Min x="10" y="3" z="1" />
               <BlockOrientation Forward="Left" Up="Backward" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_Corner2Base</SubtypeName>
               <Min x="-8" y="3" z="1" />
               <BlockOrientation Forward="Left" Up="Backward" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_Corner2Base</SubtypeName>
               <Min x="8" y="3" z="1" />
               <BlockOrientation Forward="Forward" Up="Left" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_Corner2Base</SubtypeName>
               <Min x="-10" y="3" z="-1" />
               <BlockOrientation Forward="Right" Up="Forward" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_Corner2Base</SubtypeName>
               <Min x="10" y="3" z="-1" />
               <BlockOrientation Forward="Backward" Up="Right" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_Corner2Base</SubtypeName>
               <Min x="-8" y="3" z="-1" />
               <BlockOrientation Forward="Backward" Up="Right" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_Corner2Base</SubtypeName>
               <Min x="8" y="3" z="-1" />
               <BlockOrientation Forward="Right" Up="Forward" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_Block</SubtypeName>
               <Min x="-9" y="4" z="0" />
               <ColorMaskHSV x="0" y="-0.8" z="0.2" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_Block</SubtypeName>
               <Min x="9" y="4" z="0" />
               <ColorMaskHSV x="0" y="-0.8" z="0.2" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_Block</SubtypeName>
               <Min x="-9" y="5" z="0" />
               <ColorMaskHSV x="0" y="-0.8" z="0.2" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_Conc_Block</SubtypeName>
               <Min x="9" y="5" z="0" />
               <ColorMaskHSV x="0" y="-0.8" z="0.2" />
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>LargeArmorHalfPanelLight</SubtypeName>
-              <EntityId>108448104800664230</EntityId>
+              <EntityId>130893658567923433</EntityId>
               <Min x="-9" y="4" z="-1" />
               <BlockOrientation Forward="Left" Up="Down" />
               <ColorMaskHSV x="0.0722222254" y="-0.63" z="0.05" />
               <SkinSubtypeId>Wood_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>LargeArmorHalfPanelLight</SubtypeName>
-              <EntityId>127335605984182625</EntityId>
+              <EntityId>91780086829947798</EntityId>
               <Min x="9" y="4" z="-1" />
               <BlockOrientation Forward="Left" Up="Down" />
               <ColorMaskHSV x="0.0722222254" y="-0.63" z="0.05" />
               <SkinSubtypeId>Wood_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>LargeArmorHalfPanelLight</SubtypeName>
-              <EntityId>100326435679497545</EntityId>
+              <EntityId>79124386992329680</EntityId>
               <Min x="-8" y="4" z="0" />
               <BlockOrientation Forward="Forward" Up="Down" />
               <ColorMaskHSV x="0.0722222254" y="-0.63" z="0.05" />
               <SkinSubtypeId>Wood_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>LargeArmorHalfPanelLight</SubtypeName>
-              <EntityId>132291448007361964</EntityId>
+              <EntityId>124597775228738790</EntityId>
               <Min x="8" y="4" z="0" />
               <BlockOrientation Forward="Backward" Up="Down" />
               <ColorMaskHSV x="0.0722222254" y="-0.63" z="0.05" />
               <SkinSubtypeId>Wood_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>LargeArmorHalfPanelLight</SubtypeName>
-              <EntityId>139429915115375086</EntityId>
+              <EntityId>123394759956647393</EntityId>
               <Min x="-10" y="4" z="0" />
               <BlockOrientation Forward="Backward" Up="Down" />
               <ColorMaskHSV x="0.0722222254" y="-0.63" z="0.05" />
               <SkinSubtypeId>Wood_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>LargeArmorHalfPanelLight</SubtypeName>
-              <EntityId>84448039300662809</EntityId>
+              <EntityId>111974908552620432</EntityId>
               <Min x="10" y="4" z="0" />
               <BlockOrientation Forward="Forward" Up="Down" />
               <ColorMaskHSV x="0.0722222254" y="-0.63" z="0.05" />
               <SkinSubtypeId>Wood_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>LargeArmorHalfPanelLight</SubtypeName>
-              <EntityId>105311647290844257</EntityId>
+              <EntityId>114477595903768779</EntityId>
               <Min x="-9" y="4" z="1" />
               <BlockOrientation Forward="Right" Up="Down" />
               <ColorMaskHSV x="0.0722222254" y="-0.63" z="0.05" />
               <SkinSubtypeId>Wood_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>LargeArmorHalfPanelLight</SubtypeName>
-              <EntityId>102967087544106290</EntityId>
+              <EntityId>92777581339796924</EntityId>
               <Min x="9" y="4" z="1" />
               <BlockOrientation Forward="Right" Up="Down" />
               <ColorMaskHSV x="0.0722222254" y="-0.63" z="0.05" />
               <SkinSubtypeId>Wood_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>LargeGridBeamBlockHalfSlope</SubtypeName>
-              <EntityId>121640650868710170</EntityId>
+              <EntityId>99330654416581217</EntityId>
               <Min x="10" y="5" z="0" />
               <BlockOrientation Forward="Down" Up="Forward" />
               <ColorMaskHSV x="0.0722222254" y="-0.63" z="0.05" />
               <SkinSubtypeId>Wood_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>LargeGridBeamBlockHalfSlope</SubtypeName>
-              <EntityId>83086931793612461</EntityId>
+              <EntityId>130059108926755292</EntityId>
               <Min x="-10" y="5" z="0" />
               <BlockOrientation Forward="Down" Up="Backward" />
               <ColorMaskHSV x="0.0722222254" y="-0.63" z="0.05" />
               <SkinSubtypeId>Wood_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>LargeGridBeamBlockHalfSlope</SubtypeName>
-              <EntityId>81707592418123496</EntityId>
+              <EntityId>107352004470890126</EntityId>
               <Min x="9" y="5" z="1" />
               <BlockOrientation Forward="Down" Up="Right" />
               <ColorMaskHSV x="0.0722222254" y="-0.63" z="0.05" />
               <SkinSubtypeId>Wood_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>LargeGridBeamBlockHalfSlope</SubtypeName>
-              <EntityId>86416673567631386</EntityId>
+              <EntityId>141507704767483574</EntityId>
               <Min x="-9" y="5" z="1" />
               <BlockOrientation Forward="Down" Up="Right" />
               <ColorMaskHSV x="0.0722222254" y="-0.63" z="0.05" />
               <SkinSubtypeId>Wood_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>LargeGridBeamBlockHalfSlope</SubtypeName>
-              <EntityId>123648526665310121</EntityId>
+              <EntityId>125355333092056287</EntityId>
               <Min x="9" y="5" z="-1" />
               <BlockOrientation Forward="Down" Up="Left" />
               <ColorMaskHSV x="0.0722222254" y="-0.63" z="0.05" />
               <SkinSubtypeId>Wood_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>LargeGridBeamBlockHalfSlope</SubtypeName>
-              <EntityId>81250502830465310</EntityId>
+              <EntityId>124845502485833560</EntityId>
               <Min x="-9" y="5" z="-1" />
               <BlockOrientation Forward="Down" Up="Left" />
               <ColorMaskHSV x="0.0722222254" y="-0.63" z="0.05" />
               <SkinSubtypeId>Wood_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>LargeGridBeamBlockHalfSlope</SubtypeName>
-              <EntityId>130415681284193795</EntityId>
+              <EntityId>133134588140309270</EntityId>
               <Min x="8" y="5" z="0" />
               <BlockOrientation Forward="Down" Up="Backward" />
               <ColorMaskHSV x="0.0722222254" y="-0.63" z="0.05" />
               <SkinSubtypeId>Wood_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>LargeGridBeamBlockHalfSlope</SubtypeName>
-              <EntityId>126345406317460601</EntityId>
+              <EntityId>138595906621317429</EntityId>
               <Min x="-8" y="5" z="0" />
               <BlockOrientation Forward="Down" Up="Forward" />
               <ColorMaskHSV x="0.0722222254" y="-0.63" z="0.05" />
               <SkinSubtypeId>Wood_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_InteriorLight">
               <SubtypeName>LargeBlockLight_1corner</SubtypeName>
-              <EntityId>94860266007007945</EntityId>
+              <EntityId>77664458912787994</EntityId>
               <Min x="10" y="4" z="1" />
               <BlockOrientation Forward="Backward" Up="Right" />
               <ColorMaskHSV x="0.05" y="-0.22" z="0.55" />
               <SkinSubtypeId>Retrofuture_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
               <ShowOnHUD>false</ShowOnHUD>
               <ShowInTerminal>false</ShowInTerminal>
               <ShowInToolbarConfig>false</ShowInToolbarConfig>
               <ShowInInventory>true</ShowInInventory>
               <NumberInGrid>4</NumberInGrid>
               <Enabled>true</Enabled>
-              <Radius>35</Radius>
+              <Radius>20</Radius>
               <ReflectorRadius>120</ReflectorRadius>
-              <ColorGreen>0.980392158</ColorGreen>
-              <ColorBlue>0.784313738</ColorBlue>
+              <ColorGreen>0.819607854</ColorGreen>
+              <ColorBlue>0.6392157</ColorBlue>
               <Falloff>0.7</Falloff>
               <Intensity>0.7</Intensity>
               <BlinkIntervalSeconds>0</BlinkIntervalSeconds>
@@ -793,22 +700,21 @@
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_InteriorLight">
               <SubtypeName>LargeBlockLight_1corner</SubtypeName>
-              <EntityId>95668260248004859</EntityId>
+              <EntityId>133641149795828257</EntityId>
               <Min x="-10" y="4" z="1" />
               <BlockOrientation Forward="Backward" Up="Left" />
               <ColorMaskHSV x="0.05" y="-0.22" z="0.55" />
               <SkinSubtypeId>Retrofuture_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
               <ShowOnHUD>false</ShowOnHUD>
               <ShowInTerminal>false</ShowInTerminal>
               <ShowInToolbarConfig>false</ShowInToolbarConfig>
               <ShowInInventory>true</ShowInInventory>
               <NumberInGrid>3</NumberInGrid>
               <Enabled>true</Enabled>
-              <Radius>35</Radius>
+              <Radius>20</Radius>
               <ReflectorRadius>120</ReflectorRadius>
-              <ColorGreen>0.980392158</ColorGreen>
-              <ColorBlue>0.784313738</ColorBlue>
+              <ColorGreen>0.819607854</ColorGreen>
+              <ColorBlue>0.6392157</ColorBlue>
               <Falloff>0.7</Falloff>
               <Intensity>0.7</Intensity>
               <BlinkIntervalSeconds>0</BlinkIntervalSeconds>
@@ -818,22 +724,21 @@
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_InteriorLight">
               <SubtypeName>LargeBlockLight_1corner</SubtypeName>
-              <EntityId>90592671094835514</EntityId>
+              <EntityId>126133022052710866</EntityId>
               <Min x="8" y="4" z="1" />
               <BlockOrientation Forward="Backward" Up="Left" />
               <ColorMaskHSV x="0.05" y="-0.22" z="0.55" />
               <SkinSubtypeId>Retrofuture_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
               <ShowOnHUD>false</ShowOnHUD>
               <ShowInTerminal>false</ShowInTerminal>
               <ShowInToolbarConfig>false</ShowInToolbarConfig>
               <ShowInInventory>true</ShowInInventory>
               <NumberInGrid>2</NumberInGrid>
               <Enabled>true</Enabled>
-              <Radius>35</Radius>
+              <Radius>20</Radius>
               <ReflectorRadius>120</ReflectorRadius>
-              <ColorGreen>0.980392158</ColorGreen>
-              <ColorBlue>0.784313738</ColorBlue>
+              <ColorGreen>0.819607854</ColorGreen>
+              <ColorBlue>0.6392157</ColorBlue>
               <Falloff>0.7</Falloff>
               <Intensity>0.7</Intensity>
               <BlinkIntervalSeconds>0</BlinkIntervalSeconds>
@@ -843,22 +748,21 @@
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_InteriorLight">
               <SubtypeName>LargeBlockLight_1corner</SubtypeName>
-              <EntityId>110257359883825216</EntityId>
+              <EntityId>119512371485911619</EntityId>
               <Min x="-8" y="4" z="1" />
               <BlockOrientation Forward="Backward" Up="Right" />
               <ColorMaskHSV x="0.05" y="-0.22" z="0.55" />
               <SkinSubtypeId>Retrofuture_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
               <ShowOnHUD>false</ShowOnHUD>
               <ShowInTerminal>false</ShowInTerminal>
               <ShowInToolbarConfig>false</ShowInToolbarConfig>
               <ShowInInventory>true</ShowInInventory>
               <NumberInGrid>1</NumberInGrid>
               <Enabled>true</Enabled>
-              <Radius>35</Radius>
+              <Radius>20</Radius>
               <ReflectorRadius>120</ReflectorRadius>
-              <ColorGreen>0.980392158</ColorGreen>
-              <ColorBlue>0.784313738</ColorBlue>
+              <ColorGreen>0.819607854</ColorGreen>
+              <ColorBlue>0.6392157</ColorBlue>
               <Falloff>0.7</Falloff>
               <Intensity>0.7</Intensity>
               <BlinkIntervalSeconds>0</BlinkIntervalSeconds>
@@ -868,22 +772,21 @@
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_InteriorLight">
               <SubtypeName>LargeBlockLight_1corner</SubtypeName>
-              <EntityId>125657753908191057</EntityId>
+              <EntityId>90853057643501882</EntityId>
               <Min x="8" y="4" z="-1" />
               <BlockOrientation Forward="Forward" Up="Left" />
               <ColorMaskHSV x="0.05" y="-0.22" z="0.55" />
               <SkinSubtypeId>Retrofuture_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
               <ShowOnHUD>false</ShowOnHUD>
               <ShowInTerminal>false</ShowInTerminal>
               <ShowInToolbarConfig>false</ShowInToolbarConfig>
               <ShowInInventory>true</ShowInInventory>
               <NumberInGrid>8</NumberInGrid>
               <Enabled>true</Enabled>
-              <Radius>35</Radius>
+              <Radius>20</Radius>
               <ReflectorRadius>120</ReflectorRadius>
-              <ColorGreen>0.980392158</ColorGreen>
-              <ColorBlue>0.784313738</ColorBlue>
+              <ColorGreen>0.819607854</ColorGreen>
+              <ColorBlue>0.6392157</ColorBlue>
               <Falloff>0.7</Falloff>
               <Intensity>0.7</Intensity>
               <BlinkIntervalSeconds>0</BlinkIntervalSeconds>
@@ -893,22 +796,21 @@
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_InteriorLight">
               <SubtypeName>LargeBlockLight_1corner</SubtypeName>
-              <EntityId>107559419638819034</EntityId>
+              <EntityId>77383669999220663</EntityId>
               <Min x="-8" y="4" z="-1" />
               <BlockOrientation Forward="Forward" Up="Right" />
               <ColorMaskHSV x="0.05" y="-0.22" z="0.55" />
               <SkinSubtypeId>Retrofuture_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
               <ShowOnHUD>false</ShowOnHUD>
               <ShowInTerminal>false</ShowInTerminal>
               <ShowInToolbarConfig>false</ShowInToolbarConfig>
               <ShowInInventory>true</ShowInInventory>
               <NumberInGrid>7</NumberInGrid>
               <Enabled>true</Enabled>
-              <Radius>35</Radius>
+              <Radius>20</Radius>
               <ReflectorRadius>120</ReflectorRadius>
-              <ColorGreen>0.980392158</ColorGreen>
-              <ColorBlue>0.784313738</ColorBlue>
+              <ColorGreen>0.819607854</ColorGreen>
+              <ColorBlue>0.6392157</ColorBlue>
               <Falloff>0.7</Falloff>
               <Intensity>0.7</Intensity>
               <BlinkIntervalSeconds>0</BlinkIntervalSeconds>
@@ -918,22 +820,21 @@
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_InteriorLight">
               <SubtypeName>LargeBlockLight_1corner</SubtypeName>
-              <EntityId>140652595689758143</EntityId>
+              <EntityId>130383933980430534</EntityId>
               <Min x="10" y="4" z="-1" />
               <BlockOrientation Forward="Forward" Up="Right" />
               <ColorMaskHSV x="0.05" y="-0.22" z="0.55" />
               <SkinSubtypeId>Retrofuture_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
               <ShowOnHUD>false</ShowOnHUD>
               <ShowInTerminal>false</ShowInTerminal>
               <ShowInToolbarConfig>false</ShowInToolbarConfig>
               <ShowInInventory>true</ShowInInventory>
               <NumberInGrid>6</NumberInGrid>
               <Enabled>true</Enabled>
-              <Radius>35</Radius>
+              <Radius>20</Radius>
               <ReflectorRadius>120</ReflectorRadius>
-              <ColorGreen>0.980392158</ColorGreen>
-              <ColorBlue>0.784313738</ColorBlue>
+              <ColorGreen>0.819607854</ColorGreen>
+              <ColorBlue>0.6392157</ColorBlue>
               <Falloff>0.7</Falloff>
               <Intensity>0.7</Intensity>
               <BlinkIntervalSeconds>0</BlinkIntervalSeconds>
@@ -943,22 +844,21 @@
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_InteriorLight">
               <SubtypeName>LargeBlockLight_1corner</SubtypeName>
-              <EntityId>100715629178900119</EntityId>
+              <EntityId>96460416018893229</EntityId>
               <Min x="-10" y="4" z="-1" />
               <BlockOrientation Forward="Forward" Up="Left" />
               <ColorMaskHSV x="0.05" y="-0.22" z="0.55" />
               <SkinSubtypeId>Retrofuture_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
               <ShowOnHUD>false</ShowOnHUD>
               <ShowInTerminal>false</ShowInTerminal>
               <ShowInToolbarConfig>false</ShowInToolbarConfig>
               <ShowInInventory>true</ShowInInventory>
               <NumberInGrid>5</NumberInGrid>
               <Enabled>true</Enabled>
-              <Radius>35</Radius>
+              <Radius>20</Radius>
               <ReflectorRadius>120</ReflectorRadius>
-              <ColorGreen>0.980392158</ColorGreen>
-              <ColorBlue>0.784313738</ColorBlue>
+              <ColorGreen>0.819607854</ColorGreen>
+              <ColorBlue>0.6392157</ColorBlue>
               <Falloff>0.7</Falloff>
               <Intensity>0.7</Intensity>
               <BlinkIntervalSeconds>0</BlinkIntervalSeconds>
@@ -971,14 +871,12 @@
               <Min x="9" y="6" z="1" />
               <ColorMaskHSV x="0.55" y="0.07" z="-0.2" />
               <SkinSubtypeId>Wood_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>LargeHalfSlopeArmorBlock</SubtypeName>
               <Min x="-9" y="6" z="1" />
               <ColorMaskHSV x="0.55" y="0.07" z="-0.2" />
               <SkinSubtypeId>Wood_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>LargeHalfSlopeArmorBlock</SubtypeName>
@@ -986,7 +884,6 @@
               <BlockOrientation Forward="Right" Up="Up" />
               <ColorMaskHSV x="0.55" y="0.07" z="-0.2" />
               <SkinSubtypeId>Wood_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>LargeHalfSlopeArmorBlock</SubtypeName>
@@ -994,42 +891,37 @@
               <BlockOrientation Forward="Left" Up="Up" />
               <ColorMaskHSV x="0.55" y="0.07" z="-0.2" />
               <SkinSubtypeId>Wood_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_LA_Slab_Half_Corner_Split</SubtypeName>
-              <EntityId>88206515668219608</EntityId>
+              <EntityId>129749177750126809</EntityId>
               <Min x="-8" y="6" z="1" />
               <BlockOrientation Forward="Backward" Up="Up" />
               <ColorMaskHSV x="0.55" y="0.07" z="-0.2" />
               <SkinSubtypeId>Wood_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_LA_Slab_Half_Corner_Split</SubtypeName>
-              <EntityId>74570987491944724</EntityId>
+              <EntityId>132873115909667254</EntityId>
               <Min x="8" y="6" z="1" />
               <BlockOrientation Forward="Left" Up="Up" />
               <ColorMaskHSV x="0.55" y="0.07" z="-0.2" />
               <SkinSubtypeId>Wood_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_LA_Slab_Half_Corner_Split</SubtypeName>
-              <EntityId>90653382229516932</EntityId>
+              <EntityId>104817837420987031</EntityId>
               <Min x="-8" y="6" z="-1" />
               <BlockOrientation Forward="Right" Up="Up" />
               <ColorMaskHSV x="0.55" y="0.07" z="-0.2" />
               <SkinSubtypeId>Wood_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_LA_Slab_Half_Corner_Split</SubtypeName>
-              <EntityId>110163124536948430</EntityId>
+              <EntityId>139192760773549193</EntityId>
               <Min x="8" y="6" z="-1" />
               <ColorMaskHSV x="0.55" y="0.07" z="-0.2" />
               <SkinSubtypeId>Wood_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>LargeHalfArmorBlock</SubtypeName>
@@ -1037,7 +929,6 @@
               <BlockOrientation Forward="Down" Up="Forward" />
               <ColorMaskHSV x="0.55" y="0.07" z="-0.2" />
               <SkinSubtypeId>Wood_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>LargeHalfArmorBlock</SubtypeName>
@@ -1045,7 +936,6 @@
               <BlockOrientation Forward="Down" Up="Forward" />
               <ColorMaskHSV x="0.55" y="0.07" z="-0.2" />
               <SkinSubtypeId>Wood_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>LargeHalfSlopeArmorBlock</SubtypeName>
@@ -1053,7 +943,6 @@
               <BlockOrientation Forward="Down" Up="Right" />
               <ColorMaskHSV x="0.55" y="0.07" z="-0.2" />
               <SkinSubtypeId>Wood_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>LargeHalfSlopeArmorBlock</SubtypeName>
@@ -1061,42 +950,37 @@
               <BlockOrientation Forward="Down" Up="Left" />
               <ColorMaskHSV x="0.55" y="0.07" z="-0.2" />
               <SkinSubtypeId>Wood_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_LA_Slab_Half_Corner_Split</SubtypeName>
-              <EntityId>79541585763097808</EntityId>
+              <EntityId>88805600130445024</EntityId>
               <Min x="-10" y="6" z="1" />
               <BlockOrientation Forward="Left" Up="Up" />
               <ColorMaskHSV x="0.55" y="0.07" z="-0.2" />
               <SkinSubtypeId>Wood_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_LA_Slab_Half_Corner_Split</SubtypeName>
-              <EntityId>87922576702144247</EntityId>
+              <EntityId>114759575253436035</EntityId>
               <Min x="10" y="6" z="1" />
               <BlockOrientation Forward="Backward" Up="Up" />
               <ColorMaskHSV x="0.55" y="0.07" z="-0.2" />
               <SkinSubtypeId>Wood_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_LA_Slab_Half_Corner_Split</SubtypeName>
-              <EntityId>105141417343489343</EntityId>
+              <EntityId>91699377032616305</EntityId>
               <Min x="-10" y="6" z="-1" />
               <ColorMaskHSV x="0.55" y="0.07" z="-0.2" />
               <SkinSubtypeId>Wood_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>AQD_LG_LA_Slab_Half_Corner_Split</SubtypeName>
-              <EntityId>72159877100653112</EntityId>
+              <EntityId>141782851519032971</EntityId>
               <Min x="10" y="6" z="-1" />
               <BlockOrientation Forward="Right" Up="Up" />
               <ColorMaskHSV x="0.55" y="0.07" z="-0.2" />
               <SkinSubtypeId>Wood_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>LargeHalfSlopeArmorBlock</SubtypeName>
@@ -1104,7 +988,6 @@
               <BlockOrientation Forward="Backward" Up="Up" />
               <ColorMaskHSV x="0.55" y="0.07" z="-0.2" />
               <SkinSubtypeId>Wood_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>LargeHalfSlopeArmorBlock</SubtypeName>
@@ -1112,87 +995,77 @@
               <BlockOrientation Forward="Backward" Up="Up" />
               <ColorMaskHSV x="0.55" y="0.07" z="-0.2" />
               <SkinSubtypeId>Wood_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>LargeArmorQuarterPanelLight</SubtypeName>
-              <EntityId>112472103059158217</EntityId>
+              <EntityId>80728584179218634</EntityId>
               <Min x="8" y="5" z="1" />
               <BlockOrientation Forward="Down" Up="Left" />
               <ColorMaskHSV x="0.0722222254" y="-0.63" z="0.05" />
               <SkinSubtypeId>Wood_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>LargeArmorQuarterPanelLight</SubtypeName>
-              <EntityId>77638373957243653</EntityId>
+              <EntityId>129107769135122950</EntityId>
               <Min x="-8" y="5" z="1" />
               <BlockOrientation Forward="Down" Up="Backward" />
               <ColorMaskHSV x="0.0722222254" y="-0.63" z="0.05" />
               <SkinSubtypeId>Wood_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>LargeArmorQuarterPanelLight</SubtypeName>
-              <EntityId>90462799359344340</EntityId>
+              <EntityId>139034738817275908</EntityId>
               <Min x="-10" y="5" z="1" />
               <BlockOrientation Forward="Down" Up="Left" />
               <ColorMaskHSV x="0.0722222254" y="-0.63" z="0.05" />
               <SkinSubtypeId>Wood_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>LargeArmorQuarterPanelLight</SubtypeName>
-              <EntityId>121610912832905517</EntityId>
+              <EntityId>76463854849974504</EntityId>
               <Min x="10" y="5" z="1" />
               <BlockOrientation Forward="Down" Up="Backward" />
               <ColorMaskHSV x="0.0722222254" y="-0.63" z="0.05" />
               <SkinSubtypeId>Wood_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>LargeArmorQuarterPanelLight</SubtypeName>
-              <EntityId>87104035814252250</EntityId>
+              <EntityId>100311178491419470</EntityId>
               <Min x="-10" y="5" z="-1" />
               <BlockOrientation Forward="Down" Up="Forward" />
               <ColorMaskHSV x="0.0722222254" y="-0.63" z="0.05" />
               <SkinSubtypeId>Wood_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>LargeArmorQuarterPanelLight</SubtypeName>
-              <EntityId>129711310663080103</EntityId>
+              <EntityId>117453947965542459</EntityId>
               <Min x="10" y="5" z="-1" />
               <BlockOrientation Forward="Down" Up="Right" />
               <ColorMaskHSV x="0.0722222254" y="-0.63" z="0.05" />
               <SkinSubtypeId>Wood_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>LargeArmorQuarterPanelLight</SubtypeName>
-              <EntityId>85399821509629251</EntityId>
+              <EntityId>132641862213121252</EntityId>
               <Min x="-8" y="5" z="-1" />
               <BlockOrientation Forward="Down" Up="Right" />
               <ColorMaskHSV x="0.0722222254" y="-0.63" z="0.05" />
               <SkinSubtypeId>Wood_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_CubeBlock">
               <SubtypeName>LargeArmorQuarterPanelLight</SubtypeName>
-              <EntityId>108782935532138021</EntityId>
+              <EntityId>116974090753810443</EntityId>
               <Min x="8" y="5" z="-1" />
               <BlockOrientation Forward="Down" Up="Forward" />
               <ColorMaskHSV x="0.0722222254" y="-0.63" z="0.05" />
               <SkinSubtypeId>Wood_Armor</SkinSubtypeId>
-              <BuiltBy>144115188075855895</BuiltBy>
             </MyObjectBuilder_CubeBlock>
             <MyObjectBuilder_CubeBlock xsi:type="MyObjectBuilder_TerminalBlock">
               <SubtypeName>ControlPanel</SubtypeName>
-              <EntityId>115907353876439003</EntityId>
+              <EntityId>96697320945434042</EntityId>
               <Min x="0" y="2" z="-1" />
               <ColorMaskHSV x="0" y="-0.8" z="0" />
               <Owner>144115188075855895</Owner>
-              <BuiltBy>144115188075855895</BuiltBy>
               <ShareMode>Faction</ShareMode>
               <ShowOnHUD>false</ShowOnHUD>
               <ShowInTerminal>true</ShowInTerminal>
@@ -1252,6 +1125,7 @@
           </BlockGroups>
           <DisplayName>Entrance Marker</DisplayName>
           <DestructibleBlocks>true</DestructibleBlocks>
+          <CreatePhysics>false</CreatePhysics>
           <IsRespawnGrid>false</IsRespawnGrid>
           <LocalCoordSys>14</LocalCoordSys>
           <TargetingTargets />
@@ -1259,6 +1133,7 @@
         </CubeGrid>
       </CubeGrids>
       <EnvironmentType>None</EnvironmentType>
+      <NPCSeatlessUpDirectionOverride xsi:nil="true" />
       <WorkshopId>0</WorkshopId>
       <OwnerSteamId>76561198022171391</OwnerSteamId>
       <Points>0</Points>

@@ -2,7 +2,6 @@
 <Definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <EntityComponents>
 
-    <!-- Verify Radius -->
     <EntityComponent xsi:type="MyObjectBuilder_InventoryComponentDefinition">
       <Id>
         <TypeId>Inventory</TypeId>
@@ -11,20 +10,17 @@
       <Description>
         [MES Zone]
 
-        [PublicName:Ansion Surface]
+        [PublicName:Ansion Wilderness]
 
         [Active:true]
         [Persistent:true]
 
-        [Radius:25000]
+        [Radius:85000]
 
         [PlanetaryZone:true]
         [PlanetName:Ansion]
         [Direction:{X:0 Y:0 Z:0}]
         [HeightOffset:0]
-
-        [UseZoneAnnounce:true]
-        [ZoneEnterAnnounce:Entering Wilderness]
       </Description>
     </EntityComponent>
     <EntityComponent xsi:type="MyObjectBuilder_InventoryComponentDefinition">
@@ -35,11 +31,10 @@
       <Description>
         [MES Zone Conditions]
 
-        [ZoneName:Ansion Surface]
+        [ZoneName:Ansion Wilderness]
       </Description>
     </EntityComponent>
 
-    <!-- Verify Radius -->
     <EntityComponent xsi:type="MyObjectBuilder_InventoryComponentDefinition">
       <Id>
         <TypeId>Inventory</TypeId>
@@ -53,7 +48,7 @@
         [Active:true]
         [Persistent:true]
 
-        [Radius:45000]
+        [Radius:105000]
 
         [PlanetaryZone:true]
         [PlanetName:Ansion]
@@ -73,7 +68,6 @@
       </Description>
     </EntityComponent>
 
-    <!-- Verify Radius -->
     <EntityComponent xsi:type="MyObjectBuilder_InventoryComponentDefinition">
       <Id>
         <TypeId>Inventory</TypeId>
@@ -87,15 +81,12 @@
         [Active:true]
         [Persistent:true]
 
-        [Radius:100000]
+        [Radius:160000]
 
         [PlanetaryZone:true]
         [PlanetName:Ansion]
         [Direction:{X:0 Y:0 Z:0}]
         [HeightOffset:0]
-
-        [UseZoneAnnounce:true]
-        [ZoneEnterAnnounce:Entering Ansion Orbit]
       </Description>
     </EntityComponent>
     <EntityComponent xsi:type="MyObjectBuilder_InventoryComponentDefinition">

@@ -10,7 +10,7 @@
       <Description>
         [MES Zone]
 
-        [PublicName:Jundar]
+        [PublicName:Jundar Farmstead]
 
         [Active:true]
         [Persistent:true]
@@ -21,9 +21,6 @@
         [PlanetName:Ansion]
         [Direction:{X:-0.481718236387802 Y:0.0290836968599783 Z:-0.875843410267145}]
         [HeightOffset:0]
-
-        [UseZoneAnnounce:true]
-        [ZoneEnterAnnounce:Entering Jundar Farmstead]
       </Description>
     </EntityComponent>
     <EntityComponent xsi:type="MyObjectBuilder_InventoryComponentDefinition">
@@ -34,7 +31,7 @@
       <Description>
         [MES Zone Conditions]
 
-        [ZoneName:Jundar]
+        [ZoneName:Jundar Farmstead]
       </Description>
     </EntityComponent>
 
